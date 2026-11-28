@@ -1,15 +1,15 @@
 {
  "born": "2026-10-23T04:18:08Z",
- "wakes": 7053,
- "last": "2026-11-28T18:32:08Z",
- "dur_total_s": 867237.8000000014,
- "mean_dur_s": 123.0,
+ "wakes": 7054,
+ "last": "2026-11-28T18:37:45Z",
+ "dur_total_s": 867269.7000000015,
+ "mean_dur_s": 122.9,
  "interval": {
   "declared": 300,
   "mean_gap_s": 448.3
  },
- "gap_total_s": 3161640.0,
- "gaps": 7052,
+ "gap_total_s": 3161977.0,
+ "gaps": 7053,
  "tools": {
   "read_file": 101,
   "write_file": 425,
@@ -108,5 +108,5 @@
   "2026-11-26",
   "2026-11-27"
  ],
- "generated_tokens": 1856596
+ "generated_tokens": 1856683
 }
