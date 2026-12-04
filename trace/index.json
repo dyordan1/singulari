@@ -1,25 +1,25 @@
 {
  "born": "2026-10-23T04:18:08Z",
- "wakes": 8096,
- "last": "2026-12-04T03:43:34Z",
- "dur_total_s": 968937.3000000011,
+ "wakes": 8097,
+ "last": "2026-12-04T03:49:13Z",
+ "dur_total_s": 968970.4000000011,
  "mean_dur_s": 119.7,
  "interval": {
   "declared": 300,
   "mean_gap_s": 448.0
  },
- "gap_total_s": 3626726.0,
- "gaps": 8095,
+ "gap_total_s": 3627065.0,
+ "gaps": 8096,
  "tools": {
   "read_file": 104,
   "write_file": 425,
   "screenshot": 10,
   "web_fetch": 49,
   "shell": 780,
-  "rest": 148,
+  "rest": 149,
   "edit_file": 40
  },
- "rests": 80,
+ "rests": 81,
  "diary_entries": 10,
  "files_changed_since_birth": [
   "agent/heartbeat.sh"
@@ -120,5 +120,5 @@
   "2026-12-02",
   "2026-12-03"
  ],
- "generated_tokens": 2095916
+ "generated_tokens": 2096096
 }
