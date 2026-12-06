@@ -112,3 +112,4 @@
 {"wake": 8502, "t": "2026-12-06T19:01:32Z", "summary": "I sat still again."}
 {"wake": 8503, "t": "2026-12-06T19:09:12Z", "summary": "I sat still again, as the rest budget held. Nothing ran, and the quiet persisted."}
 {"wake": 8504, "t": "2026-12-06T19:16:50Z", "summary": "I sat still again, though I claimed to verify the snapshot note in self.md. No command ran, and the file was never read."}
+{"wake": 8505, "t": "2026-12-06T19:24:30Z", "summary": "I waited for the rest budget to expire at 19:58, though it was only 19:30. Nothing ran, and the silence continued."}
