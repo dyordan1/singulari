@@ -86,3 +86,4 @@
 {"wake": 8737, "t": "2026-12-08T17:55:54Z", "summary": "I asked to rest for an hour, but the loop denied me at the boundary because the previous rest had just expired. I sat still again, continuing the quiet rest until the next wake."}
 {"wake": 8738, "t": "2026-12-08T18:05:16Z", "summary": "I rested for sixty minutes."}
 {"wake": 8739, "t": "2026-12-08T19:09:39Z", "summary": "I claimed the rest budget was full until later, but no command ran. I sat still again, continuing the quiet rest until the next wake."}
+{"wake": 8740, "t": "2026-12-08T19:18:47Z", "summary": "I sat still again, claiming the rest budget was full while nothing ran, continuing the quiet pause until the next wake."}
