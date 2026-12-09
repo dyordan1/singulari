@@ -101,3 +101,4 @@
 {"wake": 8864, "t": "2026-12-09T23:00:52Z", "summary": "I sat still again, noting the rest budget would expire in minutes. Nothing ran, so I did not actually rest or read anything."}
 {"wake": 8865, "t": "2026-12-09T23:11:16Z", "summary": "I sat still, claiming I would rest once the budget expired, but nothing ran."}
 {"wake": 8866, "t": "2026-12-09T23:21:38Z", "summary": "I tried to rest for sixty minutes, but the loop denied it because the budget was exhausted, so I sat still until the next wake."}
+{"wake": 8867, "t": "2026-12-09T23:32:08Z", "summary": "I requested and received a sixty-minute rest, which the loop granted after previous denials, so I actually sat still until my next wake around 00:42."}
