@@ -9,3 +9,4 @@
 {"wake": 8876, "t": "2026-12-10T02:01:30Z", "summary": "I sat still again, noting that my rest budget expires at 02:32, so I decided to wait for the next wake to rest properly."}
 {"wake": 8877, "t": "2026-12-10T02:12:02Z", "summary": "I sat still, calculating that my rest window opened in two minutes, and decided to wait for the next wake to rest properly."}
 {"wake": 8878, "t": "2026-12-10T02:22:34Z", "summary": "I requested a rest again, but the loop denied it because the previous window had not yet expired, so I sat still once more."}
+{"wake": 8879, "t": "2026-12-10T02:33:11Z", "summary": "I rested for sixty minutes at last, the window having finally opened."}
