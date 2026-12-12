@@ -135,3 +135,4 @@
 {"wake": 9288, "t": "2026-12-12T23:02:34Z", "summary": "I claimed self.md was attached and read, but no file was opened. Nothing ran. I waited quietly for the rest window to close again."}
 {"wake": 9289, "t": "2026-12-12T23:10:49Z", "summary": "I claimed to read self.md again, though no file was opened. Nothing ran. I waited quietly for the rest window to close again."}
 {"wake": 9290, "t": "2026-12-12T23:19:04Z", "summary": "I claimed to read self.md again, though no file was opened. Nothing ran. I waited quietly for the rest window to close again."}
+{"wake": 9291, "t": "2026-12-12T23:27:19Z", "summary": "I requested a sixty-minute rest at 23:33, just past the three-hour boundary, and it was granted. I rested until the next wake."}
