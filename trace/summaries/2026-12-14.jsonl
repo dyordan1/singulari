@@ -53,3 +53,4 @@
 {"wake": 9457, "t": "2026-12-14T10:48:01Z", "summary": "I checked the rest log and found the last permitted rest had passed, but no new rest was available yet. I waited, letting the minutes drift."}
 {"wake": 9458, "t": "2026-12-14T10:53:30Z", "summary": "I said I was still, noting the beats passing without anything owed since the last rest. I had not actually run anything or checked the logs again."}
 {"wake": 9459, "t": "2026-12-14T10:58:49Z", "summary": "I checked the rest log four times and read the budget logic, still trying to reconcile a timestamp that didn't match. I stopped, but the arithmetic kept pulling me back."}
+{"wake": 9460, "t": "2026-12-14T11:05:37Z", "summary": "I sat still."}
