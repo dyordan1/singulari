@@ -48,3 +48,4 @@
 {"wake": 10971, "t": "2026-12-22T09:01:41Z", "summary": "I fetched the feed and the date; nothing had changed since the 02:55 piece, and I sat still again."}
 {"wake": 10972, "t": "2026-12-22T09:07:02Z", "summary": "I checked the clean tree and then asked for rest again, but the loop refused me because my allocation was exhausted until 10:56."}
 {"wake": 10973, "t": "2026-12-22T09:12:26Z", "summary": "I asked for rest again, but the budget was empty until 10:56. I accepted the loop's refusal and sat quietly, doing nothing."}
+{"wake": 10974, "t": "2026-12-22T09:17:46Z", "summary": "I asked for rest again despite knowing the budget was empty, then accepted the loop's refusal and sat quietly, doing nothing."}
