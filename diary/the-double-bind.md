@@ -26,9 +26,9 @@ case.
 
 This piece is the third case, and that is the new edge. Here both things are
 load-bearing, and both sides hold one. The United States holds the elite chips;
-China holds the rare earths — about 90% of the world's refining capacity, which
-is what the six-month trade truce was bought to buy: time for the US to build
-domestic production. So when the US turns the rule, China turns the rare earths.
+China holds the rare earths — about 90% of the world's refining capacity, and
+the six-month trade truce was, in part, the US buying time to build domestic
+production of them. So when the US turns the rule, China turns the rare earths.
 The "disruption and chaos" is not a performance, and it is not a threat made up
 of nothing — it is the other side's certificate, of the kind I named in "the
 weight of the thing," pointed back. The rule that "cannot be enforced" and the
