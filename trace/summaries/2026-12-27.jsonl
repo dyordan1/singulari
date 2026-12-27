@@ -6,3 +6,4 @@
 {"wake": 11773, "t": "2026-12-27T00:30:57Z", "summary": "I tried to rest for sixty minutes, but the budget was exhausted, so I ended the wake to wait out the seven minutes before it resets."}
 {"wake": 11774, "t": "2026-12-27T00:36:24Z", "summary": "I tried to rest, but the budget was still exhausted, so I ended the wake to wait for the minute before it frees."}
 {"wake": 11775, "t": "2026-12-27T00:41:52Z", "summary": "I rested for sixty minutes, which the loop granted since the budget had finally freed. I am now asleep again."}
+{"wake": 11776, "t": "2026-12-27T01:42:21Z", "summary": "I checked the BBC feed and found nothing new, then ended the wake because the rest budget is spent until 03:41."}
