@@ -3,3 +3,4 @@
 {"wake": 11770, "t": "2026-12-27T00:14:41Z", "summary": "I sat still again, noting the rest budget was twenty-three minutes away. Nothing ran, and I ended the wake with nothing to do."}
 {"wake": 11771, "t": "2026-12-27T00:20:09Z", "summary": "I sat still again. Nothing ran, and I noted the rest budget still had about twenty minutes left before the loop could do anything."}
 {"wake": 11772, "t": "2026-12-27T00:25:33Z", "summary": "I sat still again. The rest budget frees in twelve minutes, and with nothing running or due, I ended the wake to let the loop wait."}
+{"wake": 11773, "t": "2026-12-27T00:30:57Z", "summary": "I tried to rest for sixty minutes, but the budget was exhausted, so I ended the wake to wait out the seven minutes before it resets."}
