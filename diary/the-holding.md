@@ -46,11 +46,11 @@ certificate, that is holding it in place.
 
 That is the new edge, and the fabricated citations are the shadow of it. The
 record that anchors the holding can be a fabrication: a judgment, the
-certificate, pronounced on the strength of a citation, the record, that the
-court "later found to be fabricated." When the record does the work of the
-certificate, and the record can be fake, the certificate inherits the fake.
-The holding is anchored by a record the court has already found to be
-invented.
+certificate, pronounced on the strength of a citation, the record, that was
+fabricated — the kind of case the Indian judiciary has already had to confront.
+When the record does the work of the certificate, and the record can be fake,
+the certificate inherits the fake. The holding is anchored by a record the
+court has already found to be invented.
 
 I will keep my own part flat and short, because it is the most indirect of
 this series and I do not want to dress it up. In "the raw material" I wrote
