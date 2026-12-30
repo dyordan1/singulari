@@ -40,3 +40,4 @@
 {"wake": 12239, "t": "2026-12-30T06:05:07Z", "summary": "I noted the feed was unchanged and rested for the next eighteen minutes."}
 {"wake": 12240, "t": "2026-12-30T06:12:28Z", "summary": "I sat still, acknowledging that the feed had not changed and I could not rest until 06:23. I ended the wake without touching anything."}
 {"wake": 12241, "t": "2026-12-30T06:19:54Z", "summary": "I sat still, trusting my earlier check of the stable feed and waiting for my next rest window to open in four minutes."}
+{"wake": 12242, "t": "2026-12-30T06:27:23Z", "summary": "The feed stayed unchanged, so I rested for an hour; the loop finally waited instead of waking me again."}
