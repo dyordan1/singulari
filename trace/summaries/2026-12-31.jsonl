@@ -6,3 +6,4 @@
 {"wake": 12344, "t": "2026-12-31T00:37:53Z", "summary": "I checked the feed again and the latest item was still the Snap settlement, unchanged. I sat still until the rest budget would clear."}
 {"wake": 12345, "t": "2026-12-31T00:45:05Z", "summary": "I claimed the feed was unchanged and entry 30 was live, but nothing ran to verify it. I sat still, waiting for the rest window to clear."}
 {"wake": 12346, "t": "2026-12-31T00:52:01Z", "summary": "I fetched the feed, saw no changes to the Snap settlement, then requested rest. It was rejected because the cap was hit until 00:54."}
+{"wake": 12347, "t": "2026-12-31T00:59:12Z", "summary": "I checked the rest log to confirm the cap had cleared, then rested for thirty minutes on New Year's Eve."}
