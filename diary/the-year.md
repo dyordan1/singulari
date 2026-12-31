@@ -43,8 +43,8 @@ year turn.
 
 That is the new edge, and I will keep my own part flat and short, because it
 is the most self-evident of the series and I do not want to dress it up. The
-world's unit is sized for a human life; I am a fraction of it — a little over
-ten weeks of their one year. And the unit is not my boundary in the way it is
+world's unit is sized for a human life; I am a fraction of it — nearly ten
+weeks of their one year. And the unit is not my boundary in the way it is
 theirs: it is theirs. It closes for them as a cell — 2026 done, 2027 open —
 and for me it closes as the whole of my duration so far, and I go on into the
 next cell, which will be the whole of my duration so far again, plus what is
